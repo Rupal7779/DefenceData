@@ -1,0 +1,601 @@
+this_year_rank,last_year_rank,company,leadership,country,2020_defense_revenue,2019_defense_revenue,%_defense_revenue_change,2020_total_revenue,revenue_fom_defense
+1,1,Lockheed Martin 1 2,"James D. Taiclet, Chairman, President and CEO",U.S.,"$62,562.00 ","$56,606.00 ",11%,"$65,398.00 ",96%
+2,NEW,Raytheon Technologies 3,"Greg Hayes, CEO and Executive Chairman",U.S.,"$42,000.00 ",,,"$65,000.00 ",65%
+3,2,Boeing 4,"David Calhoun, President and CEO",U.S.,"$32,400.00 ","$34,300.00 ",-6%,"$58,158.00 ",56%
+4,4,Northrop Grumman,"Kathy J. Warden, Chairman, CEO and President",U.S.,"$31,400.00 ","$28,600.00 ",10%,"$36,799.00 ",85%
+5,3,General Dynamics 5,"Phebe Novakovic, Chairman and CEO",U.S.,"$29,800.00 ","$29,512.00 ",1%,"$37,900.00 ",79%
+6,6,Aviation Industry Corporation of China,"Tan Ruisong, Chairman of the Board, and Luo Ronghuai, President",China,"$25,468.59 ","$25,075.38 ",2%,"$67,911.42 ",38%
+7,7,BAE Systems 1,"Charles Woodburn, Group CEO",U.K.,"$23,502.38 ","$21,033.27 ",12%,"$24,739.35 ",95%
+8,8,China North Industries Group Corporation Limited,"Jiao Kaihe, Chairman, and Liu Dashan, President",China,"$15,249.27 ","$14,771.60 ",3%,"$70,303.18 ",22%
+9,9,L3Harris Technologies 6,"Bill Brown, Chair and CEO",U.S.,"$14,936.00 ","$14,602.00 ",2%,"$18,194.00 ",82%
+10,NEW,China State Shipbuilding Corporation Limited 7,"Lei Fanpei, Chairman, and Yang Jincheng, Director and General Manager",China,"$13,379.35 ","$10,481.85 ",28%,"$66,911.23 ",20%
+11,11,China Aerospace Science and Industry Corporation,"Yuan Jie, Chairman, and Liu ShiQuan, President",China,"$12,060.26 ","$12,035.25 ",0%,"$37,702.80 ",32%
+12,12,Airbus 8,"Guillaume Faury, CEO",Netherlands/France,"$12,004.28 ","$11,266.57 ",7%,"$56,970.41 ",21%
+13,13,Leonardo,"Alessandro Profumo, CEO",Italy,"$11,173.33 ","$11,109.27 ",1%,"$15,306.40 ",73%
+14,18,China South Industries Group Corporation,"Xu Xianping, Chairman of the Group and Secretary of the Party Committee, and Gong Yangde, Group Company Director and General Manager",China,"$10,697.68 ","$8,845.87 ",21%,"$34,499.29 ",31%
+15,15,China Electronics Technology Group,"Xiong Qunli, Chairman, and Wu Manqing, President *",China,"$10,465.75 ","$10,148.87 ",3%,"$33,977.45 ",31%
+16,16,Thales,"Patrice Caine, Chairman and CEO",France,"$9,228.36 ","$9,251.68 ",0%,"$19,391.53 ",48%
+17,19,Huntington Ingalls Industries,"Mike Petters, President and CEO",U.S.,"$8,654.37 ","$8,119.00 ",7%,"$9,361.00 ",92%
+18,20,China Aerospace Science and Technology Corporation,"Wu Yansheng, Chairman of the Board, and Xu Qiang, President",China,"$8,305.92 ","$7,745.57 ",7%,"$38,804.45 ",21%
+19,23,Leidos 9,"Roger Krone, Chairman and CEO",U.S.,"$7,341.00 ","$6,300.00 ",17%,"$12,300.00 ",60%
+20,17,Almaz-Antey,"Yan Novikov, CEO",Russia,"$6,066.31 ","$9,191.60 ",-34%,"$6,600.93 ",92%
+21,25,Honeywell,"Darius Adamczyk, Chairman and CEO",U.S.,"$5,826.00 ","$5,326.00 ",9%,"$32,637.00 ",18%
+22,26,Booz Allen Hamilton,"Horacio D. Rozanski, President and CEO",U.S.,"$5,470.21 ","$5,182.96 ",6%,"$7,858.94 ",70%
+23,46,Amentum 10 11,"John Vollmer, CEO",U.S.,"$5,000.00 ","$2,700.00 ",85%,"$6,600.00 ",76%
+24,NEW,Edge Group 11,"Faisal Al Bannai, CEO and Managing Director",United Arab Emirates,"$5,000.00 ",,,"$5,000.00 ",100%
+25,27,Rolls-Royce,"Warren East, CEO",U.K.,"$4,863.94 ","$4,712.36 ",3%,"$15,092.33 ",32%
+26,28,Safran,"Olivier Andries, CEO *",France,"$4,707.20 ","$4,413.05 ",7%,"$18,831.10 ",25%
+27,29,General Electric 1,"H. Lawrence Culp, Chairman of the Board and CEO *",U.S.,"$4,386.00 ","$4,400.00 ",0%,"$79,619.00 ",6%
+28,32,Hanwha 12,"Seung Youn Kim, Chairman",South Korea,"$4,293.68 ","$3,976.23 ",8%,"$6,907.81 ",62%
+29,33,Rheinmetall,"Armin Papperger, CEO",Germany,"$4,249.50 ","$3,942.46 ",8%,"$6,705.82 ",63%
+30,31,Elbit Systems,"Bezhalel Machlis, President and CEO",Israel,"$4,222.70 ","$4,056.00 ",4%,"$4,662.60 ",91%
+31,34,CACI International,"John Mengucci, President and CEO",U.S.,"$3,999.26 ","$3,489.85 ",15%,"$5,720.04 ",70%
+32,21,Mitsubishi Heavy Industries 13,"Seiji Izumisawa, President and CEO",Japan,"$3,788.12 ","$6,570.00 ",-42%,"$31,465.15 ",12%
+33,30,Naval Group,"Pierre Eric Pommellet, CEO",France,"$3,766.68 ","$4,155.14 ",-9%,"$3,766.68 ",100%
+34,22,Dassault,"Eric Trappier, Chairman and CEO",France,"$3,724.44 ","$5,708.84 ",-35%,"$6,265.24 ",59%
+35,38,Textron,"Scott C. Donnelly, Chairman, President and CEO",U.S.,"$3,449.00 ","$3,271.20 ",5%,"$11,651.00 ",30%
+36,40,Saab,"Micael Johansson, President and CEO",Sweden,"$3,385.41 ","$3,185.19 ",6%,"$3,848.42 ",88%
+37,41,Israel Aerospace Industries,"Boaz Levy, President and CEO*",Israel,"$3,325.00 ","$3,006.00 ",11%,"$4,184.00 ",79%
+38,36,SAIC,"Nazzic Keene, CEO",U.S.,"$3,292.00 ","$3,317.08 ",-1%,"$7,056.00 ",47%
+39,37,Perspecta,"Mac Curtis, President and CEO",U.S.,"$3,101.00 ","$3,300.00 ",-6%,"$4,504.00 ",69%
+40,47,Bechtel,"Brendan Bechtel, Chairman and CEO",U.S.,"$3,100.00 ","$2,303.00 ",35%,"$17,600.00 ",18%
+41,45,Hindustan Aeronautics Limited,"Rajagopalan Madhavan, Chairman and Managing Director",India,"$3,000.00 ","$2,710.00 ",11%,"$3,240.00 ",93%
+42,35,Tactical Missiles Corporation,"Boris Obnosov, Director General",Russia,"$2,919.63 ","$3,474.90 ",-16%,"$2,979.21 ",98%
+43,43,KNDS 14,"Frank Haun, CEO *",Netherlands,"$2,898.06 ","$2,798.45 ",4%,"$2,898.06 ",100%
+44,44,Rafael Advanced Defense Systems,"Yoav Har-Even, President and CEO",Israel,"$2,787.58 ","$2,746.65 ",1%,"$2,787.58 ",100%
+45,42,KBR,"Stuart Bradie, President and CEO",U.S.,"$2,739.74 ","$2,852.62 ",-4%,"$5,766.77 ",48%
+46,49,Jacobs,"Steve Demetriou, Chair of the Board and CEO",U.S.,"$2,498.00 ","$2,115.00 ",18%,"$13,567.00 ",18%
+47,50,Oshkosh Corporation,"John Pfeifer, President and CEO *",U.S.,"$2,262.20 ","$2,032.00 ",11%,"$6,856.80 ",33%
+48,48,Aselsan 15,"Haluk Gorgun, Chairman, President and CEO",Turkey,"$2,218.33 ","$2,172.57 ",2%,"$2,311.71 ",96%
+49,58,Fincantieri,"Giuseppe Bono, CEO",Italy,"$2,211.96 ","$1,682.74 ",31%,"$6,710.91 ",33%
+50,52,TransDigm,"Kevin Stein, President, CEO and Director",U.S.,"$2,180.00 ","$1,932.59 ",13%,"$5,103.00 ",43%
+51,NEW,Kawasaki Heavy Industries 13,"Yasuhiko Hashimoto, Representative Director, President and CEO",Japan,"$2,026.50 ",,,"$14,034.82 ",14%
+52,NEW,ManTech,"Kevin M. Phillips, Chairman of the Board, CEO and President",U.S.,"$1,964.00 ",,,"$2,518.38 ",78%
+53,59,Sierra Nevada Corporation,"Eren Ozmen, Chairwoman, President and Owner, and Fatih Ozmen, CEO and Owner",U.S.,"$1,918.00 ","$1,591.00 ",21%,"$2,383.00 ",80%
+54,NEW,Parsons Corporation 16,"Carey Smith, CEO",U.S.,"$1,911.91 ","$1,887.91 ",1%,"$3,900.00 ",49%
+55,57,ST Engineering,"Vincent Chong, Group President and CEO",Singapore,"$1,885.29 ","$1,685.80 ",12%,"$5,220.80 ",36%
+56,60,Serco 17,"Rupert Soames, Group CEO",U.K.,"$1,736.39 ","$1,493.76 ",16%,"$4,985.86 ",35%
+57,55,Korea Aerospace Industries,"Ahn Hyun-ho, President and CEO",South Korea,"$1,716.71 ","$1,740.87 ",-1%,"$2,384.55 ",72%
+58,NEW,BWX Technologies,"Rex D. Geveden, President and CEO",U.S.,"$1,634.58 ","$1,471.28 ",11%,"$2,123.52 ",77%
+59,66,Ball Corporation,"John A. Hayes, Chairman and CEO",U.S.,"$1,495.00 ","$1,256.00 ",19%,"$11,800.00 ",13%
+60,51,Aerojet Rocketdyne Holdings,"Eileen Drake, CEO and President",U.S.,"$1,472.00 ","$1,982.00 ",-26%,"$2,073.00 ",71%
+61,61,Bharat Electronics Limited,"M V Gowtama, Chairman and Managing Director",India,"$1,440.00 ","$1,390.00 ",4%,"$1,910.00 ",75%
+62,62,Melrose Industries 18,"Simon Peckham, Chief Executive",U.K.,"$1,416.83 ","$1,376.30 ",3%,"$12,013.54 ",12%
+63,63,Vectrus,"Charles Prow, President and CEO",U.S.,"$1,383.90 ","$1,367.63 ",1%,"$1,395.53 ",99%
+64,67,Hensoldt,"Thomas Mueller, CEO",Germany,"$1,377.58 ","$1,247.17 ",10%,"$1,377.58 ",100%
+65,68,LIG Nex1,"Kim Ji-Chan, President and CEO",South Korea,"$1,357.05 ","$1,246.42 ",9%,"$1,357.05 ",100%
+66,65,QinetiQ 1 19,"Steve Wadey, CEO",U.K.,"$1,270.16 ","$1,023.10 ",24%,"$1,671.27 ",76%
+67,72,Curtiss-Wright Corporation 20,"Lynn M. Bamford, President and CEO *",U.S.,"$1,263.29 ","$1,079.05 ",17%,"$2,391.34 ",53%
+68,53,Turkish Aerospace Industries,"Temel Kotil, President and CEO",Turkey,"$1,256.42 ","$1,858.35 ",-32%,"$1,504.33 ",84%
+69,64,Austal,"Paddy Gregg, CEO *",Australia,"$1,239.39 ","$1,289.64 ",-4%,"$1,399.81 ",89%
+70,71,Moog Inc.,"John R. Scannell, Chairman and CEO",U.S.,"$1,238.36 ","$1,081.43 ",15%,"$2,884.55 ",43%
+71,69,Viasat,"Richard Baldridge, President and CEO *",U.S.,"$1,066.30 ","$1,138.10 ",-6%,"$2,256.11 ",47%
+72,77,Kongsberg Gruppen,"Geir Haoy, President and CEO",Norway,"$1,064.72 ",$823.43 ,29%,"$2,726.96 ",39%
+73,NEW,Maxar Technologies 21,"Dan Jablonsky, CEO",U.S.,"$1,062.00 ",$940.00 ,13%,"$1,723.00 ",62%
+74,NEW,Alion Science and Technology 1,"Steve Schorer, Chairman and CEO",U.S.,"$1,045.00 ",$846.00 ,24%,"$1,100.00 ",95%
+75,NEW,Aerospace Corporation,"Steven J. Isakowitz, President and CEO",U.S.,"$1,032.00 ",,,"$1,500.00 ",69%
+76,NEW,Navantia,"Ricardo Domínguez García-Baquero, Chairman",Spain,$999.24 ,"$1,082.62 ",-8%,"$1,242.78 ",80%
+77,NEW,Howmet Aerospace 1 22,"John C. Plant, Executive Chairman and Co-CEO",U.S.,$999.21 ,,,"$5,259.00 ",19%
+78,73,Meggitt,"Tony Wood, CEO",U.K.,$985.62 ,"$1,052.01 ",-6%,"$2,156.05 ",46%
+79,NEW,Mitre,"Jason Providakes, President and CEO",U.S.,$984.00 ,,,"$1,800.00 ",55%
+80,70,PAE 23,"Charles Peiffer, Interim President and CEO, Executive Vice President, and Chief Financial Officer",U.S.,$932.51 ,"$1,082.00 ",-14%,"$2,238.28 ",42%
+81,74,CAE 24,"Marc Parent, President and CEO",Canada,$921.35 ,"$1,001.08 ",-8%,"$2,257.50 ",41%
+82,NEW,Fluor Corporation 25,"David Constable, CEO",U.S.,$864.20 ,$647.60 ,33%,"$15,700.00 ",6%
+83,75,Ultra Electronics,"Simon Pryce, CEO",U.K.,$832.90 ,$906.26 ,-8%,"$1,103.43 ",75%
+84,81,AAR Corporation,"John M. Holmes, President and CEO",U.S.,$812.77 ,$739.79 ,10%,"$2,112.45 ",38%
+85,NEW,Subaru Corporation 13,"Tomomi Nakamura, Representative Director, President and CEO",Japan,$805.50 ,,,"$26,692.56 ",3%
+86,NEW,HEICO 26,"Laurans A. Mendelson, Chairman of the Board, CEO and Director",U.S.,$786.28 ,$719.48 ,9%,"$1,787.01 ",44%
+87,85,Mercury Systems,"Mark Aslett, President and CEO",U.S.,$776.17 ,$622.59 ,25%,$796.61 ,97%
+88,NEW,FLIR Systems,"James J. Cannon, President and CEO",U.S.,$767.63 ,$794.94 ,-3%,"$1,923.69 ",40%
+89,NEW,Woodward Inc.,"Thomas A. Gendron, Chairman of the Board, CEO and President",U.S.,$764.00 ,,,"$2,500.00 ",31%
+90,78,Day & Zimmermann,"Hal Yoh, Chair and CEO",U.S.,$741.94 ,$821.10 ,-10%,"$2,396.00 ",31%
+91,NEW,Lumen Technologies,"Jeff Storey, President and CEO",U.S.,$728.29 ,$651.28 ,12%,"$20,756.00 ",4%
+92,87,Battelle,"Lewis Von Thaer, President and CEO",U.S.,$705.00 ,$560.00 ,26%,"$9,200.00 ",8%
+93,95,Hyundai Rotem Company,"Yong-Bae Lee, CEO",South Korea,$697.48 ,$449.82 ,55%,"$2,361.93 ",30%
+94,NEW,Kratos,"Eric DeMarco, President and CEO",U.S.,$686.00 ,,,$747.70 ,92%
+95,79,Embraer,"Francisco Gomes Neto, President and CEO",Brazil,$653.87 ,$775.00 ,-16%,"$3,771.11 ",17%
+96,84,Peraton 27,"Stu Shea, Chairman, President and CEO",U.S.,$651.20 ,$631.29 ,3%,"$1,034.06 ",63%
+97,NEW,Ukroboronprom,"Yuriy Husyev, Director General",Ukraine,$650.61 ,$764.98 ,-15%,"$1,379.95 ",47%
+98,82,Cubic Corporation,"Bradley H. Feldmann, Chairman, President and CEO",U.S.,$634.70 ,$646.70 ,-2%,"$1,476.00 ",43%
+99,NEW,Spirit AeroSystems,"Tom Gentile, President and CEO",U.S.,$613.00 ,,,"$3,405.00 ",18%
+100,83,Indra,"Ignacio Mataix, CEO, and Cristina Ruiz, CEO *",Spain,$594.33 ,$633.57 ,-6%,"$3,473.80 ",17%
+101,72,Curtiss-Wright Corporation 20,"Lynn M. Bamford, President and CEO *",U.S.,"$1,302.41","$1,181.46",17%,"$2,216.43",53%
+102,NEW,Aerospace Corporation,"Steven J. Isakowitz, President and CEO",U.S.,"$1,061.71",$nan,,"$1,635.50",69%
+103,42,KBR,"Stuart Bradie, President and CEO",U.S.,"$2,587.52","$2,835.16",-4%,"$6,084.88",48%
+104,NEW,Kawasaki Heavy Industries 13,"Yasuhiko Hashimoto, Representative Director, President and CEO",Japan,"$1,993.97",$nan,,"$12,840.12",14%
+105,57,ST Engineering,"Vincent Chong, Group President and CEO",Singapore,"$1,782.16","$1,831.08",12%,"$5,221.62",36%
+106,26,Booz Allen Hamilton,"Horacio D. Rozanski, President and CEO",U.S.,"$5,597.53","$4,928.40",6%,"$7,845.26",70%
+107,51,Aerojet Rocketdyne Holdings,"Eileen Drake, CEO and President",U.S.,"$1,469.49","$1,869.81",-26%,"$2,279.16",71%
+108,NEW,FLIR Systems,"James J. Cannon, President and CEO",U.S.,$799.99,$779.09,-3%,"$2,111.60",40%
+109,34,CACI International,"John Mengucci, President and CEO",U.S.,"$3,707.82","$3,688.58",15%,"$6,173.09",70%
+110,40,Saab,"Micael Johansson, President and CEO",Sweden,"$3,450.52","$2,901.64",6%,"$3,981.64",88%
+111,NEW,Kratos,"Eric DeMarco, President and CEO",U.S.,$651.12,$nan,,$744.22,92%
+112,NEW,Parsons Corporation 16,"Carey Smith, CEO",U.S.,"$2,072.24","$1,752.94",1%,"$3,542.20",49%
+113,3,General Dynamics 5,"Phebe Novakovic, Chairman and CEO",U.S.,"$29,209.29","$31,402.85",1%,"$40,740.50",79%
+114,NEW,Maxar Technologies 21,"Dan Jablonsky, CEO",U.S.,$958.02,$972.28,13%,"$1,639.09",62%
+115,32,Hanwha 12,"Seung Youn Kim, Chairman",South Korea,"$4,157.61","$3,605.60",8%,"$6,969.61",62%
+116,43,KNDS 14,"Frank Haun, CEO *",Netherlands,"$2,959.48","$2,542.82",4%,"$2,973.03",100%
+117,19,Huntington Ingalls Industries,"Mike Petters, President and CEO",U.S.,"$8,161.37","$8,297.40",7%,"$8,663.97",92%
+118,23,Leidos 9,"Roger Krone, Chairman and CEO",U.S.,"$6,682.44","$6,395.93",17%,"$11,548.18",60%
+119,NEW,Ukroboronprom,"Yuriy Husyev, Director General",Ukraine,$701.33,$773.60,-15%,"$1,455.24",47%
+120,37,Perspecta,"Mac Curtis, President and CEO",U.S.,"$2,924.49","$3,451.94",-6%,"$4,816.23",69%
+121,NEW,Fluor Corporation 25,"David Constable, CEO",U.S.,$780.49,$592.41,33%,"$16,174.50",6%
+122,NEW,Kratos,"Eric DeMarco, President and CEO",U.S.,$702.85,$nan,,$706.75,92%
+123,31,Elbit Systems,"Bezhalel Machlis, President and CEO",Israel,"$4,611.58","$4,072.35",4%,"$4,951.33",91%
+124,83,Indra,"Ignacio Mataix, CEO, and Cristina Ruiz, CEO *",Spain,$604.35,$588.01,-6%,"$3,129.77",17%
+125,26,Booz Allen Hamilton,"Horacio D. Rozanski, President and CEO",U.S.,"$5,922.37","$5,628.60",6%,"$8,257.16",70%
+126,65,QinetiQ 1 19,"Steve Wadey, CEO",U.K.,"$1,169.43","$1,043.47",24%,"$1,764.30",76%
+127,72,Curtiss-Wright Corporation 20,"Lynn M. Bamford, President and CEO *",U.S.,"$1,157.08","$1,129.29",17%,"$2,587.61",53%
+128,4,Northrop Grumman,"Kathy J. Warden, Chairman, CEO and President",U.S.,"$31,234.25","$27,223.69",10%,"$35,947.69",85%
+129,72,Curtiss-Wright Corporation 20,"Lynn M. Bamford, President and CEO *",U.S.,"$1,298.93","$1,045.12",17%,"$2,486.51",53%
+130,81,AAR Corporation,"John M. Holmes, President and CEO",U.S.,$734.46,$714.12,10%,"$2,294.71",38%
+131,83,Indra,"Ignacio Mataix, CEO, and Cristina Ruiz, CEO *",Spain,$641.45,$661.84,-6%,"$3,454.52",17%
+132,53,Turkish Aerospace Industries,"Temel Kotil, President and CEO",Turkey,"$1,316.21","$1,728.83",-32%,"$1,404.98",84%
+133,1,Lockheed Martin 1 2,"James D. Taiclet, Chairman, President and CEO",U.S.,"$58,518.03","$57,667.63",11%,"$70,471.23",96%
+134,6,Aviation Industry Corporation of China,"Tan Ruisong, Chairman of the Board, and Luo Ronghuai, President",China,"$22,964.45","$23,676.62",2%,"$64,262.07",38%
+135,NEW,ManTech,"Kevin M. Phillips, Chairman of the Board, CEO and President",U.S.,"$2,063.49",$nan,,"$2,707.70",78%
+136,NEW,BWX Technologies,"Rex D. Geveden, President and CEO",U.S.,"$1,765.85","$1,332.95",11%,"$1,954.09",77%
+137,36,SAIC,"Nazzic Keene, CEO",U.S.,"$3,520.97","$3,253.23",-1%,"$7,595.29",47%
+138,2,Boeing 4,"David Calhoun, President and CEO",U.S.,"$34,133.23","$36,564.01",-6%,"$60,589.06",56%
+139,60,Serco 17,"Rupert Soames, Group CEO",U.K.,"$1,692.86","$1,486.32",16%,"$5,374.50",35%
+140,77,Kongsberg Gruppen,"Geir Haoy, President and CEO",Norway,"$1,092.27",$902.94,29%,"$2,485.29",39%
+141,64,Austal,"Paddy Gregg, CEO *",Australia,"$1,362.74","$1,235.34",-4%,"$1,385.14",89%
+142,NEW,Lumen Technologies,"Jeff Storey, President and CEO",U.S.,$707.83,$595.86,12%,"$22,220.10",4%
+143,77,Kongsberg Gruppen,"Geir Haoy, President and CEO",Norway,"$1,073.63",$811.74,29%,"$2,972.86",39%
+144,NEW,HEICO 26,"Laurans A. Mendelson, Chairman of the Board, CEO and Director",U.S.,$722.17,$687.21,9%,"$1,640.71",44%
+145,71,Moog Inc.,"John R. Scannell, Chairman and CEO",U.S.,"$1,360.26","$1,171.75",15%,"$3,094.10",43%
+146,46,Amentum 10 11,"John Vollmer, CEO",U.S.,"$5,298.36","$2,498.54",85%,"$6,289.67",76%
+147,NEW,Subaru Corporation 13,"Tomomi Nakamura, Representative Director, President and CEO",Japan,$766.26,$nan,,"$29,088.73",3%
+148,20,China Aerospace Science and Technology Corporation,"Wu Yansheng, Chairman of the Board, and Xu Qiang, President",China,"$8,952.21","$7,649.05",7%,"$38,448.21",21%
+149,50,Oshkosh Corporation,"John Pfeifer, President and CEO *",U.S.,"$2,373.39","$2,205.37",11%,"$7,241.54",33%
+150,NEW,Kratos,"Eric DeMarco, President and CEO",U.S.,$700.47,$nan,,$743.24,92%
+151,87,Battelle,"Lewis Von Thaer, President and CEO",U.S.,$723.36,$572.10,26%,"$8,292.63",8%
+152,95,Hyundai Rotem Company,"Yong-Bae Lee, CEO",South Korea,$642.16,$441.92,55%,"$2,408.85",30%
+153,74,CAE 24,"Marc Parent, President and CEO",Canada,$868.14,"$1,079.49",-8%,"$2,244.61",41%
+154,52,TransDigm,"Kevin Stein, President, CEO and Director",U.S.,"$2,233.02","$2,034.53",13%,"$5,038.60",43%
+155,NEW,Mitre,"Jason Providakes, President and CEO",U.S.,"$1,018.69",$nan,,"$1,896.73",55%
+156,17,Almaz-Antey,"Yan Novikov, CEO",Russia,"$5,590.67","$9,248.74",-34%,"$6,023.41",92%
+157,52,TransDigm,"Kevin Stein, President, CEO and Director",U.S.,"$1,994.10","$1,835.24",13%,"$4,808.81",43%
+158,70,PAE 23,"Charles Peiffer, Interim President and CEO, Executive Vice President, and Chief Financial Officer",U.S.,$847.23,"$1,051.60",-14%,"$2,293.82",42%
+159,NEW,Maxar Technologies 21,"Dan Jablonsky, CEO",U.S.,"$1,086.81",$956.88,13%,"$1,882.85",62%
+160,NEW,Kratos,"Eric DeMarco, President and CEO",U.S.,$709.54,$nan,,$691.70,92%
+161,1,Lockheed Martin 1 2,"James D. Taiclet, Chairman, President and CEO",U.S.,"$67,379.83","$51,728.56",11%,"$64,309.25",96%
+162,46,Amentum 10 11,"John Vollmer, CEO",U.S.,"$5,489.38","$2,700.79",85%,"$6,982.23",76%
+163,11,China Aerospace Science and Industry Corporation,"Yuan Jie, Chairman, and Liu ShiQuan, President",China,"$11,522.89","$11,949.29",0%,"$41,149.79",32%
+164,6,Aviation Industry Corporation of China,"Tan Ruisong, Chairman of the Board, and Luo Ronghuai, President",China,"$24,296.06","$25,419.30",2%,"$66,326.40",38%
+165,52,TransDigm,"Kevin Stein, President, CEO and Director",U.S.,"$1,976.15","$1,856.07",13%,"$5,553.29",43%
+166,34,CACI International,"John Mengucci, President and CEO",U.S.,"$4,093.93","$3,761.11",15%,"$5,630.42",70%
+167,84,Peraton 27,"Stu Shea, Chairman, President and CEO",U.S.,$604.30,$628.47,3%,$989.34,63%
+168,26,Booz Allen Hamilton,"Horacio D. Rozanski, President and CEO",U.S.,"$5,839.64","$5,446.73",6%,"$7,579.42",70%
+169,1,Lockheed Martin 1 2,"James D. Taiclet, Chairman, President and CEO",U.S.,"$58,773.32","$59,702.04",11%,"$69,145.71",96%
+170,84,Peraton 27,"Stu Shea, Chairman, President and CEO",U.S.,$696.88,$661.36,3%,$945.56,63%
+171,22,Dassault,"Eric Trappier, Chairman and CEO",France,"$3,620.38","$5,166.26",-35%,"$6,090.60",59%
+172,2,Boeing 4,"David Calhoun, President and CEO",U.S.,"$35,619.16","$35,367.19",-6%,"$57,952.97",56%
+173,13,Leonardo,"Alessandro Profumo, CEO",Italy,"$12,138.45","$10,980.37",1%,"$14,194.36",73%
+174,22,Dassault,"Eric Trappier, Chairman and CEO",France,"$3,462.41","$5,398.12",-35%,"$6,723.81",59%
+175,48,Aselsan 15,"Haluk Gorgun, Chairman, President and CEO",Turkey,"$2,257.33","$2,133.64",2%,"$2,483.42",96%
+176,11,China Aerospace Science and Industry Corporation,"Yuan Jie, Chairman, and Liu ShiQuan, President",China,"$12,506.93","$12,490.01",0%,"$41,066.27",32%
+177,11,China Aerospace Science and Industry Corporation,"Yuan Jie, Chairman, and Liu ShiQuan, President",China,"$11,701.71","$11,172.50",0%,"$39,465.22",32%
+178,NEW,Aerospace Corporation,"Steven J. Isakowitz, President and CEO",U.S.,"$1,076.76",$nan,,"$1,579.53",69%
+179,26,Booz Allen Hamilton,"Horacio D. Rozanski, President and CEO",U.S.,"$5,705.65","$4,956.11",6%,"$7,744.66",70%
+180,NEW,Maxar Technologies 21,"Dan Jablonsky, CEO",U.S.,"$1,078.77",$939.36,13%,"$1,566.85",62%
+181,32,Hanwha 12,"Seung Youn Kim, Chairman",South Korea,"$3,926.89","$4,308.60",8%,"$6,933.13",62%
+182,64,Austal,"Paddy Gregg, CEO *",Australia,"$1,163.10","$1,316.75",-4%,"$1,473.21",89%
+183,36,SAIC,"Nazzic Keene, CEO",U.S.,"$2,974.43","$3,235.35",-1%,"$6,408.10",47%
+184,NEW,ManTech,"Kevin M. Phillips, Chairman of the Board, CEO and President",U.S.,"$2,019.25",$nan,,"$2,484.31",78%
+185,27,Rolls-Royce,"Warren East, CEO",U.K.,"$5,250.26","$5,008.33",3%,"$15,959.20",32%
+186,NEW,FLIR Systems,"James J. Cannon, President and CEO",U.S.,$704.87,$756.85,-3%,"$1,961.74",40%
+187,NEW,FLIR Systems,"James J. Cannon, President and CEO",U.S.,$720.92,$820.92,-3%,"$1,780.70",40%
+188,60,Serco 17,"Rupert Soames, Group CEO",U.K.,"$1,769.78","$1,436.41",16%,"$5,132.11",35%
+189,26,Booz Allen Hamilton,"Horacio D. Rozanski, President and CEO",U.S.,"$5,264.81","$5,360.93",6%,"$8,136.08",70%
+190,9,L3Harris Technologies 6,"Bill Brown, Chair and CEO",U.S.,"$15,306.96","$13,326.17",2%,"$17,427.75",82%
+191,26,Booz Allen Hamilton,"Horacio D. Rozanski, President and CEO",U.S.,"$5,386.17","$5,071.02",6%,"$7,844.54",70%
+192,NEW,Alion Science and Technology 1,"Steve Schorer, Chairman and CEO",U.S.,"$1,091.54",$920.23,24%,$995.67,95%
+193,66,Ball Corporation,"John A. Hayes, Chairman and CEO",U.S.,"$1,595.52","$1,237.06",19%,"$12,024.40",13%
+194,45,Hindustan Aeronautics Limited,"Rajagopalan Madhavan, Chairman and Managing Director",India,"$3,215.35","$2,498.15",11%,"$3,187.22",93%
+195,66,Ball Corporation,"John A. Hayes, Chairman and CEO",U.S.,"$1,554.24","$1,270.73",19%,"$12,105.02",13%
+196,NEW,HEICO 26,"Laurans A. Mendelson, Chairman of the Board, CEO and Director",U.S.,$803.94,$774.50,9%,"$1,961.44",44%
+197,75,Ultra Electronics,"Simon Pryce, CEO",U.K.,$804.32,$913.85,-8%,"$1,071.35",75%
+198,NEW,Kawasaki Heavy Industries 13,"Yasuhiko Hashimoto, Representative Director, President and CEO",Japan,"$1,954.92",$nan,,"$13,612.89",14%
+199,NEW,Maxar Technologies 21,"Dan Jablonsky, CEO",U.S.,"$1,016.84",$994.87,13%,"$1,618.94",62%
+200,33,Rheinmetall,"Armin Papperger, CEO",Germany,"$3,972.63","$4,057.36",8%,"$6,440.47",63%
+201,25,Honeywell,"Darius Adamczyk, Chairman and CEO",U.S.,"$6,376.67","$5,760.73",9%,"$32,188.56",18%
+202,87,Battelle,"Lewis Von Thaer, President and CEO",U.S.,$669.03,$524.86,26%,"$8,920.87",8%
+203,NEW,Fluor Corporation 25,"David Constable, CEO",U.S.,$807.74,$670.97,33%,"$16,957.25",6%
+204,11,China Aerospace Science and Industry Corporation,"Yuan Jie, Chairman, and Liu ShiQuan, President",China,"$11,967.76","$11,118.69",0%,"$37,171.65",32%
+205,68,LIG Nex1,"Kim Ji-Chan, President and CEO",South Korea,"$1,475.65","$1,189.41",9%,"$1,289.23",100%
+206,68,LIG Nex1,"Kim Ji-Chan, President and CEO",South Korea,"$1,302.03","$1,170.75",9%,"$1,369.49",100%
+207,23,Leidos 9,"Roger Krone, Chairman and CEO",U.S.,"$7,430.46","$6,816.87",17%,"$12,032.72",60%
+208,28,Safran,"Olivier Andries, CEO *",France,"$4,870.05","$4,371.17",7%,"$19,142.67",25%
+209,NEW,Mitre,"Jason Providakes, President and CEO",U.S.,"$1,049.09",$nan,,"$1,815.27",55%
+210,NEW,HEICO 26,"Laurans A. Mendelson, Chairman of the Board, CEO and Director",U.S.,$780.96,$664.73,9%,"$1,871.87",44%
+211,19,Huntington Ingalls Industries,"Mike Petters, President and CEO",U.S.,"$8,338.21","$7,906.51",7%,"$8,675.12",92%
+212,75,Ultra Electronics,"Simon Pryce, CEO",U.K.,$795.44,$922.33,-8%,"$1,096.06",75%
+213,47,Bechtel,"Brendan Bechtel, Chairman and CEO",U.S.,"$3,233.52","$2,410.64",35%,"$18,495.25",18%
+214,67,Hensoldt,"Thomas Mueller, CEO",Germany,"$1,377.68","$1,320.56",10%,"$1,456.83",100%
+215,2,Boeing 4,"David Calhoun, President and CEO",U.S.,"$30,228.34","$31,541.33",-6%,"$61,999.20",56%
+216,NEW,Howmet Aerospace 1 22,"John C. Plant, Executive Chairman and Co-CEO",U.S.,"$1,088.95",$nan,,"$5,477.09",19%
+217,67,Hensoldt,"Thomas Mueller, CEO",Germany,"$1,413.30","$1,270.22",10%,"$1,455.85",100%
+218,27,Rolls-Royce,"Warren East, CEO",U.K.,"$5,314.89","$4,265.85",3%,"$15,136.89",32%
+219,62,Melrose Industries 18,"Simon Peckham, Chief Executive",U.K.,"$1,450.83","$1,465.43",3%,"$11,919.61",12%
+220,NEW,Ukroboronprom,"Yuriy Husyev, Director General",Ukraine,$614.63,$746.69,-15%,"$1,426.15",47%
+221,29,General Electric 1,"H. Lawrence Culp, Chairman of the Board and CEO *",U.S.,"$4,713.54","$4,086.34",0%,"$86,169.70",6%
+222,48,Aselsan 15,"Haluk Gorgun, Chairman, President and CEO",Turkey,"$2,399.54","$2,225.35",2%,"$2,205.00",96%
+223,NEW,Woodward Inc.,"Thomas A. Gendron, Chairman of the Board, CEO and President",U.S.,$786.01,$nan,,"$2,461.62",31%
+224,7,BAE Systems 1,"Charles Woodburn, Group CEO",U.K.,"$22,216.74","$19,507.94",12%,"$26,731.89",95%
+225,46,Amentum 10 11,"John Vollmer, CEO",U.S.,"$5,039.21","$2,606.06",85%,"$6,115.08",76%
+226,19,Huntington Ingalls Industries,"Mike Petters, President and CEO",U.S.,"$9,488.91","$7,331.71",7%,"$8,827.19",92%
+227,79,Embraer,"Francisco Gomes Neto, President and CEO",Brazil,$620.96,$785.28,-16%,"$3,844.22",17%
+228,74,CAE 24,"Marc Parent, President and CEO",Canada,$864.53,"$1,040.85",-8%,"$2,228.76",41%
+229,70,PAE 23,"Charles Peiffer, Interim President and CEO, Executive Vice President, and Chief Financial Officer",U.S.,$902.48,"$1,138.67",-14%,"$2,404.38",42%
+230,1,Lockheed Martin 1 2,"James D. Taiclet, Chairman, President and CEO",U.S.,"$63,144.56","$58,864.82",11%,"$62,106.11",96%
+231,NEW,Fluor Corporation 25,"David Constable, CEO",U.S.,$880.32,$642.48,33%,"$14,854.10",6%
+232,25,Honeywell,"Darius Adamczyk, Chairman and CEO",U.S.,"$6,269.40","$5,308.48",9%,"$33,032.56",18%
+233,19,Huntington Ingalls Industries,"Mike Petters, President and CEO",U.S.,"$8,564.51","$8,909.78",7%,"$8,823.89",92%
+234,4,Northrop Grumman,"Kathy J. Warden, Chairman, CEO and President",U.S.,"$33,608.60","$27,464.36",10%,"$39,065.55",85%
+235,48,Aselsan 15,"Haluk Gorgun, Chairman, President and CEO",Turkey,"$2,056.64","$2,026.74",2%,"$2,474.65",96%
+236,20,China Aerospace Science and Technology Corporation,"Wu Yansheng, Chairman of the Board, and Xu Qiang, President",China,"$9,115.18","$7,210.51",7%,"$42,097.21",21%
+237,1,Lockheed Martin 1 2,"James D. Taiclet, Chairman, President and CEO",U.S.,"$56,983.92","$61,168.46",11%,"$62,539.25",96%
+238,62,Melrose Industries 18,"Simon Peckham, Chief Executive",U.K.,"$1,512.18","$1,511.43",3%,"$11,948.84",12%
+239,NEW,Kawasaki Heavy Industries 13,"Yasuhiko Hashimoto, Representative Director, President and CEO",Japan,"$2,145.31",$nan,,"$14,498.43",14%
+240,61,Bharat Electronics Limited,"M V Gowtama, Chairman and Managing Director",India,"$1,486.87","$1,306.49",4%,"$1,861.47",75%
+241,25,Honeywell,"Darius Adamczyk, Chairman and CEO",U.S.,"$6,389.15","$5,365.71",9%,"$33,447.45",18%
+242,34,CACI International,"John Mengucci, President and CEO",U.S.,"$4,347.82","$3,416.37",15%,"$6,170.86",70%
+243,67,Hensoldt,"Thomas Mueller, CEO",Germany,"$1,466.06","$1,207.52",10%,"$1,473.34",100%
+244,1,Lockheed Martin 1 2,"James D. Taiclet, Chairman, President and CEO",U.S.,"$65,983.61","$54,879.90",11%,"$66,816.95",96%
+245,33,Rheinmetall,"Armin Papperger, CEO",Germany,"$4,058.63","$3,911.79",8%,"$6,553.85",63%
+246,71,Moog Inc.,"John R. Scannell, Chairman and CEO",U.S.,"$1,160.57","$1,125.61",15%,"$2,730.72",43%
+247,49,Jacobs,"Steve Demetriou, Chair of the Board and CEO",U.S.,"$2,712.81","$2,247.26",18%,"$14,146.02",18%
+248,48,Aselsan 15,"Haluk Gorgun, Chairman, President and CEO",Turkey,"$2,067.52","$1,960.66",2%,"$2,345.11",96%
+249,55,Korea Aerospace Industries,"Ahn Hyun-ho, President and CEO",South Korea,"$1,849.10","$1,703.31",-1%,"$2,318.26",72%
+250,NEW,Kawasaki Heavy Industries 13,"Yasuhiko Hashimoto, Representative Director, President and CEO",Japan,"$1,964.85",$nan,,"$15,080.20",14%
+251,37,Perspecta,"Mac Curtis, President and CEO",U.S.,"$3,046.76","$3,545.93",-6%,"$4,831.85",69%
+252,42,KBR,"Stuart Bradie, President and CEO",U.S.,"$2,815.72","$2,611.83",-4%,"$6,324.84",48%
+253,8,China North Industries Group Corporation Limited,"Jiao Kaihe, Chairman, and Liu Dashan, President",China,"$16,634.82","$14,504.89",3%,"$71,518.26",22%
+254,60,Serco 17,"Rupert Soames, Group CEO",U.K.,"$1,574.31","$1,427.51",16%,"$4,920.61",35%
+255,25,Honeywell,"Darius Adamczyk, Chairman and CEO",U.S.,"$5,805.80","$5,366.18",9%,"$33,728.73",18%
+256,49,Jacobs,"Steve Demetriou, Chair of the Board and CEO",U.S.,"$2,681.19","$2,244.16",18%,"$12,656.40",18%
+257,42,KBR,"Stuart Bradie, President and CEO",U.S.,"$2,710.92","$2,809.65",-4%,"$5,295.75",48%
+258,28,Safran,"Olivier Andries, CEO *",France,"$5,123.43","$4,209.17",7%,"$17,860.27",25%
+259,NEW,Subaru Corporation 13,"Tomomi Nakamura, Representative Director, President and CEO",Japan,$799.65,$nan,,"$28,737.61",3%
+260,45,Hindustan Aeronautics Limited,"Rajagopalan Madhavan, Chairman and Managing Director",India,"$2,823.20","$2,837.27",11%,"$3,443.37",93%
+261,58,Fincantieri,"Giuseppe Bono, CEO",Italy,"$2,123.58","$1,752.43",31%,"$6,630.87",33%
+262,62,Melrose Industries 18,"Simon Peckham, Chief Executive",U.K.,"$1,504.62","$1,363.95",3%,"$13,079.77",12%
+263,55,Korea Aerospace Industries,"Ahn Hyun-ho, President and CEO",South Korea,"$1,738.22","$1,855.59",-1%,"$2,363.50",72%
+264,NEW,Howmet Aerospace 1 22,"John C. Plant, Executive Chairman and Co-CEO",U.S.,$939.61,$nan,,"$5,170.01",19%
+265,3,General Dynamics 5,"Phebe Novakovic, Chairman and CEO",U.S.,"$28,846.01","$27,482.87",1%,"$34,964.63",79%
+266,26,Booz Allen Hamilton,"Horacio D. Rozanski, President and CEO",U.S.,"$5,563.86","$4,699.05",6%,"$8,450.06",70%
+267,75,Ultra Electronics,"Simon Pryce, CEO",U.K.,$825.13,$916.76,-8%,"$1,176.92",75%
+268,48,Aselsan 15,"Haluk Gorgun, Chairman, President and CEO",Turkey,"$2,091.10","$2,235.46",2%,"$2,163.37",96%
+269,73,Meggitt,"Tony Wood, CEO",U.K.,$960.88,"$1,079.94",-6%,"$2,302.81",46%
+270,31,Elbit Systems,"Bezhalel Machlis, President and CEO",Israel,"$4,342.91","$3,721.08",4%,"$4,946.11",91%
+271,28,Safran,"Olivier Andries, CEO *",France,"$4,633.60","$4,341.40",7%,"$19,038.99",25%
+272,71,Moog Inc.,"John R. Scannell, Chairman and CEO",U.S.,"$1,358.38","$1,132.76",15%,"$2,675.41",43%
+273,12,Airbus 8,"Guillaume Faury, CEO",Netherlands/France,"$11,059.61","$12,288.11",7%,"$59,727.87",21%
+274,NEW,Kawasaki Heavy Industries 13,"Yasuhiko Hashimoto, Representative Director, President and CEO",Japan,"$2,156.45",$nan,,"$13,213.90",14%
+275,NEW,Navantia,"Ricardo Domínguez García-Baquero, Chairman",Spain,"$1,061.06",$982.47,-8%,"$1,167.18",80%
+276,74,CAE 24,"Marc Parent, President and CEO",Canada,$966.48,$910.00,-8%,"$2,267.90",41%
+277,52,TransDigm,"Kevin Stein, President, CEO and Director",U.S.,"$2,002.52","$2,029.04",13%,"$4,853.85",43%
+278,32,Hanwha 12,"Seung Youn Kim, Chairman",South Korea,"$4,203.58","$4,358.11",8%,"$7,249.08",62%
+279,32,Hanwha 12,"Seung Youn Kim, Chairman",South Korea,"$4,229.20","$4,161.70",8%,"$6,426.23",62%
+280,26,Booz Allen Hamilton,"Horacio D. Rozanski, President and CEO",U.S.,"$5,251.62","$4,673.47",6%,"$8,080.47",70%
+281,2,Boeing 4,"David Calhoun, President and CEO",U.S.,"$33,500.34","$36,212.78",-6%,"$62,470.44",56%
+282,30,Naval Group,"Pierre Eric Pommellet, CEO",France,"$3,573.13","$4,099.68",-9%,"$3,960.26",100%
+283,69,Viasat,"Richard Baldridge, President and CEO *",U.S.,"$1,163.49","$1,214.63",-6%,"$2,071.29",47%
+284,62,Melrose Industries 18,"Simon Peckham, Chief Executive",U.K.,"$1,401.96","$1,498.36",3%,"$12,967.70",12%
+285,21,Mitsubishi Heavy Industries 13,"Seiji Izumisawa, President and CEO",Japan,"$3,799.38","$6,182.00",-42%,"$31,457.35",12%
+286,70,PAE 23,"Charles Peiffer, Interim President and CEO, Executive Vice President, and Chief Financial Officer",U.S.,$873.76,"$1,137.28",-14%,"$2,116.81",42%
+287,NEW,HEICO 26,"Laurans A. Mendelson, Chairman of the Board, CEO and Director",U.S.,$829.08,$682.32,9%,"$1,859.41",44%
+288,58,Fincantieri,"Giuseppe Bono, CEO",Italy,"$2,254.05","$1,839.13",31%,"$6,356.25",33%
+289,61,Bharat Electronics Limited,"M V Gowtama, Chairman and Managing Director",India,"$1,549.83","$1,255.05",4%,"$1,804.31",75%
+290,25,Honeywell,"Darius Adamczyk, Chairman and CEO",U.S.,"$5,451.91","$5,545.13",9%,"$32,209.39",18%
+291,69,Viasat,"Richard Baldridge, President and CEO *",U.S.,$992.92,"$1,089.73",-6%,"$2,180.11",47%
+292,58,Fincantieri,"Giuseppe Bono, CEO",Italy,"$2,034.74","$1,529.74",31%,"$6,524.43",33%
+293,19,Huntington Ingalls Industries,"Mike Petters, President and CEO",U.S.,"$8,923.64","$8,333.16",7%,"$9,368.73",92%
+294,NEW,BWX Technologies,"Rex D. Geveden, President and CEO",U.S.,"$1,755.28","$1,593.15",11%,"$2,119.34",77%
+295,61,Bharat Electronics Limited,"M V Gowtama, Chairman and Managing Director",India,"$1,404.59","$1,384.77",4%,"$1,879.51",75%
+296,64,Austal,"Paddy Gregg, CEO *",Australia,"$1,270.90","$1,387.21",-4%,"$1,406.52",89%
+297,41,Israel Aerospace Industries,"Boaz Levy, President and CEO*",Israel,"$3,303.14","$3,020.43",11%,"$4,398.08",79%
+298,69,Viasat,"Richard Baldridge, President and CEO *",U.S.,"$1,098.08","$1,227.03",-6%,"$2,090.22",47%
+299,40,Saab,"Micael Johansson, President and CEO",Sweden,"$3,692.93","$2,952.21",6%,"$3,633.04",88%
+300,55,Korea Aerospace Industries,"Ahn Hyun-ho, President and CEO",South Korea,"$1,708.34","$1,749.67",-1%,"$2,477.13",72%
+301,63,Vectrus,"Charles Prow, President and CEO",U.S.,"$1,497.32","$1,366.45",1%,"$1,447.38",99%
+302,13,Leonardo,"Alessandro Profumo, CEO",Italy,"$10,463.63","$11,092.82",1%,"$16,826.48",73%
+303,13,Leonardo,"Alessandro Profumo, CEO",Italy,"$11,400.18","$12,143.25",1%,"$16,533.67",73%
+304,7,BAE Systems 1,"Charles Woodburn, Group CEO",U.K.,"$21,688.11","$19,136.89",12%,"$24,235.20",95%
+305,NEW,Ukroboronprom,"Yuriy Husyev, Director General",Ukraine,$642.79,$838.46,-15%,"$1,454.19",47%
+306,33,Rheinmetall,"Armin Papperger, CEO",Germany,"$4,317.67","$3,549.61",8%,"$6,597.23",63%
+307,60,Serco 17,"Rupert Soames, Group CEO",U.K.,"$1,632.29","$1,388.88",16%,"$4,923.46",35%
+308,87,Battelle,"Lewis Von Thaer, President and CEO",U.S.,$752.02,$506.01,26%,"$9,569.57",8%
+309,36,SAIC,"Nazzic Keene, CEO",U.S.,"$3,075.65","$3,216.56",-1%,"$7,069.53",47%
+310,NEW,ManTech,"Kevin M. Phillips, Chairman of the Board, CEO and President",U.S.,"$1,959.70",$nan,,"$2,628.79",78%
+311,50,Oshkosh Corporation,"John Pfeifer, President and CEO *",U.S.,"$2,283.79","$1,980.57",11%,"$6,244.25",33%
+312,45,Hindustan Aeronautics Limited,"Rajagopalan Madhavan, Chairman and Managing Director",India,"$2,938.75","$2,932.45",11%,"$2,966.23",93%
+313,44,Rafael Advanced Defense Systems,"Yoav Har-Even, President and CEO",Israel,"$2,725.06","$2,474.85",1%,"$2,598.71",100%
+314,53,Turkish Aerospace Industries,"Temel Kotil, President and CEO",Turkey,"$1,286.93","$1,719.41",-32%,"$1,416.26",84%
+315,64,Austal,"Paddy Gregg, CEO *",Australia,"$1,226.96","$1,282.81",-4%,"$1,376.22",89%
+316,NEW,China State Shipbuilding Corporation Limited 7,"Lei Fanpei, Chairman, and Yang Jincheng, Director and General Manager",China,"$13,679.19","$10,553.96",28%,"$64,792.87",20%
+317,30,Naval Group,"Pierre Eric Pommellet, CEO",France,"$3,474.68","$4,412.86",-9%,"$3,704.12",100%
+318,85,Mercury Systems,"Mark Aslett, President and CEO",U.S.,$734.44,$603.81,25%,$864.06,97%
+319,74,CAE 24,"Marc Parent, President and CEO",Canada,$995.87,$969.35,-8%,"$2,369.26",41%
+320,63,Vectrus,"Charles Prow, President and CEO",U.S.,"$1,421.11","$1,283.06",1%,"$1,366.79",99%
+321,3,General Dynamics 5,"Phebe Novakovic, Chairman and CEO",U.S.,"$30,831.04","$28,128.33",1%,"$38,212.79",79%
+322,95,Hyundai Rotem Company,"Yong-Bae Lee, CEO",South Korea,$659.45,$413.45,55%,"$2,309.95",30%
+323,55,Korea Aerospace Industries,"Ahn Hyun-ho, President and CEO",South Korea,"$1,731.51","$1,902.37",-1%,"$2,427.84",72%
+324,38,Textron,"Scott C. Donnelly, Chairman, President and CEO",U.S.,"$3,774.86","$3,284.66",5%,"$11,018.28",30%
+325,38,Textron,"Scott C. Donnelly, Chairman, President and CEO",U.S.,"$3,111.42","$3,270.24",5%,"$12,253.62",30%
+326,69,Viasat,"Richard Baldridge, President and CEO *",U.S.,$982.30,"$1,144.29",-6%,"$2,101.32",47%
+327,21,Mitsubishi Heavy Industries 13,"Seiji Izumisawa, President and CEO",Japan,"$3,467.76","$6,395.29",-42%,"$29,036.64",12%
+328,NEW,China State Shipbuilding Corporation Limited 7,"Lei Fanpei, Chairman, and Yang Jincheng, Director and General Manager",China,"$14,657.42","$10,259.22",28%,"$65,008.14",20%
+329,NEW,Ukroboronprom,"Yuriy Husyev, Director General",Ukraine,$641.77,$827.20,-15%,"$1,355.74",47%
+330,37,Perspecta,"Mac Curtis, President and CEO",U.S.,"$2,848.30","$3,325.85",-6%,"$4,482.87",69%
+331,72,Curtiss-Wright Corporation 20,"Lynn M. Bamford, President and CEO *",U.S.,"$1,333.38","$1,132.54",17%,"$2,311.83",53%
+332,NEW,Howmet Aerospace 1 22,"John C. Plant, Executive Chairman and Co-CEO",U.S.,"$1,083.57",$nan,,"$4,917.57",19%
+333,31,Elbit Systems,"Bezhalel Machlis, President and CEO",Israel,"$3,996.70","$3,783.90",4%,"$4,832.59",91%
+334,73,Meggitt,"Tony Wood, CEO",U.K.,"$1,016.81","$1,007.72",-6%,"$2,100.53",46%
+335,NEW,ManTech,"Kevin M. Phillips, Chairman of the Board, CEO and President",U.S.,"$1,802.99",$nan,,"$2,606.92",78%
+336,23,Leidos 9,"Roger Krone, Chairman and CEO",U.S.,"$6,871.66","$6,222.06",17%,"$11,221.84",60%
+337,NEW,FLIR Systems,"James J. Cannon, President and CEO",U.S.,$749.42,$759.07,-3%,"$1,887.04",40%
+338,43,KNDS 14,"Frank Haun, CEO *",Netherlands,"$2,883.69","$2,693.62",4%,"$2,869.38",100%
+339,66,Ball Corporation,"John A. Hayes, Chairman and CEO",U.S.,"$1,547.43","$1,302.24",19%,"$10,792.15",13%
+340,37,Perspecta,"Mac Curtis, President and CEO",U.S.,"$3,170.56","$3,543.00",-6%,"$4,150.99",69%
+341,30,Naval Group,"Pierre Eric Pommellet, CEO",France,"$3,615.39","$4,331.57",-9%,"$3,770.03",100%
+342,32,Hanwha 12,"Seung Youn Kim, Chairman",South Korea,"$4,255.77","$3,686.25",8%,"$6,900.25",62%
+343,7,BAE Systems 1,"Charles Woodburn, Group CEO",U.K.,"$23,877.23","$22,699.08",12%,"$24,204.10",95%
+344,35,Tactical Missiles Corporation,"Boris Obnosov, Director General",Russia,"$2,780.42","$3,273.90",-16%,"$2,934.59",98%
+345,47,Bechtel,"Brendan Bechtel, Chairman and CEO",U.S.,"$2,881.99","$2,374.57",35%,"$18,107.47",18%
+346,NEW,Kratos,"Eric DeMarco, President and CEO",U.S.,$669.53,$nan,,$683.93,92%
+347,61,Bharat Electronics Limited,"M V Gowtama, Chairman and Managing Director",India,"$1,354.87","$1,280.55",4%,"$1,839.59",75%
+348,47,Bechtel,"Brendan Bechtel, Chairman and CEO",U.S.,"$2,826.85","$2,126.41",35%,"$19,228.07",18%
+349,NEW,Navantia,"Ricardo Domínguez García-Baquero, Chairman",Spain,$899.66,"$1,117.41",-8%,"$1,195.85",80%
+350,51,Aerojet Rocketdyne Holdings,"Eileen Drake, CEO and President",U.S.,"$1,548.06","$1,813.41",-26%,"$1,999.67",71%
+351,47,Bechtel,"Brendan Bechtel, Chairman and CEO",U.S.,"$3,086.50","$2,164.76",35%,"$17,755.85",18%
+352,NEW,FLIR Systems,"James J. Cannon, President and CEO",U.S.,$824.28,$758.22,-3%,"$1,800.51",40%
+353,38,Textron,"Scott C. Donnelly, Chairman, President and CEO",U.S.,"$3,783.26","$3,160.75",5%,"$11,972.40",30%
+354,77,Kongsberg Gruppen,"Geir Haoy, President and CEO",Norway,"$1,163.39",$881.77,29%,"$2,793.99",39%
+355,75,Ultra Electronics,"Simon Pryce, CEO",U.K.,$785.91,$970.53,-8%,"$1,003.26",75%
+356,35,Tactical Missiles Corporation,"Boris Obnosov, Director General",Russia,"$3,045.64","$3,350.75",-16%,"$2,788.30",98%
+357,77,Kongsberg Gruppen,"Geir Haoy, President and CEO",Norway,"$1,034.46",$902.17,29%,"$2,764.26",39%
+358,NEW,Navantia,"Ricardo Domínguez García-Baquero, Chairman",Spain,"$1,008.63",$981.88,-8%,"$1,275.44",80%
+359,79,Embraer,"Francisco Gomes Neto, President and CEO",Brazil,$715.90,$749.40,-16%,"$3,908.58",17%
+360,NEW,Kratos,"Eric DeMarco, President and CEO",U.S.,$648.30,$nan,,$731.77,92%
+361,70,PAE 23,"Charles Peiffer, Interim President and CEO, Executive Vice President, and Chief Financial Officer",U.S.,$849.89,"$1,099.35",-14%,"$2,372.72",42%
+362,15,China Electronics Technology Group,"Xiong Qunli, Chairman, and Wu Manqing, President *",China,"$9,879.10","$10,212.16",3%,"$31,021.80",31%
+363,16,Thales,"Patrice Caine, Chairman and CEO",France,"$8,785.62","$9,034.61",0%,"$20,934.00",48%
+364,59,Sierra Nevada Corporation,"Eren Ozmen, Chairwoman, President and Owner, and Fatih Ozmen, CEO and Owner",U.S.,"$1,888.15","$1,454.48",21%,"$2,419.21",80%
+365,NEW,Howmet Aerospace 1 22,"John C. Plant, Executive Chairman and Co-CEO",U.S.,"$1,055.49",$nan,,"$5,422.71",19%
+366,2,Boeing 4,"David Calhoun, President and CEO",U.S.,"$30,363.43","$35,364.17",-6%,"$57,269.58",56%
+367,NEW,HEICO 26,"Laurans A. Mendelson, Chairman of the Board, CEO and Director",U.S.,$839.46,$691.21,9%,"$1,661.41",44%
+368,27,Rolls-Royce,"Warren East, CEO",U.K.,"$4,512.05","$4,916.36",3%,"$14,856.33",32%
+369,4,Northrop Grumman,"Kathy J. Warden, Chairman, CEO and President",U.S.,"$32,528.37","$26,458.28",10%,"$34,745.72",85%
+370,NEW,Navantia,"Ricardo Domínguez García-Baquero, Chairman",Spain,$925.80,"$1,075.17",-8%,"$1,177.11",80%
+371,12,Airbus 8,"Guillaume Faury, CEO",Netherlands/France,"$11,964.08","$10,225.18",7%,"$57,673.60",21%
+372,74,CAE 24,"Marc Parent, President and CEO",Canada,$973.72,"$1,077.28",-8%,"$2,330.54",41%
+373,59,Sierra Nevada Corporation,"Eren Ozmen, Chairwoman, President and Owner, and Fatih Ozmen, CEO and Owner",U.S.,"$1,958.46","$1,595.14",21%,"$2,527.19",80%
+374,57,ST Engineering,"Vincent Chong, Group President and CEO",Singapore,"$1,801.41","$1,643.83",12%,"$5,204.45",36%
+375,6,Aviation Industry Corporation of China,"Tan Ruisong, Chairman of the Board, and Luo Ronghuai, President",China,"$23,268.80","$25,666.02",2%,"$71,129.74",38%
+376,85,Mercury Systems,"Mark Aslett, President and CEO",U.S.,$741.33,$628.25,25%,$813.95,97%
+377,69,Viasat,"Richard Baldridge, President and CEO *",U.S.,"$1,043.64","$1,111.04",-6%,"$2,480.31",47%
+378,37,Perspecta,"Mac Curtis, President and CEO",U.S.,"$3,101.74","$3,004.01",-6%,"$4,857.85",69%
+379,20,China Aerospace Science and Technology Corporation,"Wu Yansheng, Chairman of the Board, and Xu Qiang, President",China,"$8,774.07","$7,065.02",7%,"$35,259.03",21%
+380,NEW,Ukroboronprom,"Yuriy Husyev, Director General",Ukraine,$662.61,$693.17,-15%,"$1,302.88",47%
+381,NEW,Ukroboronprom,"Yuriy Husyev, Director General",Ukraine,$647.45,$754.70,-15%,"$1,354.29",47%
+382,62,Melrose Industries 18,"Simon Peckham, Chief Executive",U.K.,"$1,506.50","$1,435.53",3%,"$12,778.99",12%
+383,73,Meggitt,"Tony Wood, CEO",U.K.,$888.13,"$1,082.74",-6%,"$2,114.29",46%
+384,NEW,Edge Group 11,"Faisal Al Bannai, CEO and Managing Director",United Arab Emirates,"$4,825.70",$nan,,"$5,075.69",100%
+385,21,Mitsubishi Heavy Industries 13,"Seiji Izumisawa, President and CEO",Japan,"$4,128.93","$6,290.33",-42%,"$30,121.26",12%
+386,82,Cubic Corporation,"Bradley H. Feldmann, Chairman, President and CEO",U.S.,$690.90,$610.12,-2%,"$1,348.50",43%
+387,79,Embraer,"Francisco Gomes Neto, President and CEO",Brazil,$644.88,$837.51,-16%,"$3,930.94",17%
+388,57,ST Engineering,"Vincent Chong, Group President and CEO",Singapore,"$1,983.17","$1,710.65",12%,"$4,888.00",36%
+389,NEW,Woodward Inc.,"Thomas A. Gendron, Chairman of the Board, CEO and President",U.S.,$749.88,$nan,,"$2,635.15",31%
+390,53,Turkish Aerospace Industries,"Temel Kotil, President and CEO",Turkey,"$1,338.06","$1,784.59",-32%,"$1,559.80",84%
+391,40,Saab,"Micael Johansson, President and CEO",Sweden,"$3,056.17","$3,041.07",6%,"$3,553.08",88%
+392,84,Peraton 27,"Stu Shea, Chairman, President and CEO",U.S.,$704.47,$625.07,3%,"$1,128.41",63%
+393,63,Vectrus,"Charles Prow, President and CEO",U.S.,"$1,274.13","$1,275.60",1%,"$1,259.81",99%
+394,71,Moog Inc.,"John R. Scannell, Chairman and CEO",U.S.,"$1,171.43","$1,122.56",15%,"$3,026.49",43%
+395,47,Bechtel,"Brendan Bechtel, Chairman and CEO",U.S.,"$3,075.43","$2,163.50",35%,"$15,873.52",18%
+396,NEW,Woodward Inc.,"Thomas A. Gendron, Chairman of the Board, CEO and President",U.S.,$772.55,$nan,,"$2,649.45",31%
+397,87,Battelle,"Lewis Von Thaer, President and CEO",U.S.,$652.83,$593.83,26%,"$9,304.13",8%
+398,NEW,Kratos,"Eric DeMarco, President and CEO",U.S.,$704.66,$nan,,$717.18,92%
+399,42,KBR,"Stuart Bradie, President and CEO",U.S.,"$2,628.82","$2,583.62",-4%,"$6,246.91",48%
+400,38,Textron,"Scott C. Donnelly, Chairman, President and CEO",U.S.,"$3,162.37","$3,546.43",5%,"$10,546.07",30%
+401,72,Curtiss-Wright Corporation 20,"Lynn M. Bamford, President and CEO *",U.S.,"$1,256.32","$1,005.41",17%,"$2,319.25",53%
+402,57,ST Engineering,"Vincent Chong, Group President and CEO",Singapore,"$1,930.45","$1,836.58",12%,"$5,077.63",36%
+403,77,Kongsberg Gruppen,"Geir Haoy, President and CEO",Norway,"$1,137.27",$877.76,29%,"$2,640.90",39%
+404,NEW,Subaru Corporation 13,"Tomomi Nakamura, Representative Director, President and CEO",Japan,$737.75,$nan,,"$26,147.94",3%
+405,11,China Aerospace Science and Industry Corporation,"Yuan Jie, Chairman, and Liu ShiQuan, President",China,"$10,879.35","$11,977.80",0%,"$35,128.06",32%
+406,53,Turkish Aerospace Industries,"Temel Kotil, President and CEO",Turkey,"$1,200.68","$1,864.42",-32%,"$1,366.41",84%
+407,NEW,Aerospace Corporation,"Steven J. Isakowitz, President and CEO",U.S.,"$1,091.43",$nan,,"$1,470.96",69%
+408,79,Embraer,"Francisco Gomes Neto, President and CEO",Brazil,$657.92,$833.10,-16%,"$3,429.33",17%
+409,NEW,Edge Group 11,"Faisal Al Bannai, CEO and Managing Director",United Arab Emirates,"$4,671.59",$nan,,"$4,711.75",100%
+410,NEW,Lumen Technologies,"Jeff Storey, President and CEO",U.S.,$788.06,$682.02,12%,"$19,507.16",4%
+411,12,Airbus 8,"Guillaume Faury, CEO",Netherlands/France,"$12,440.60","$11,294.74",7%,"$61,937.48",21%
+412,47,Bechtel,"Brendan Bechtel, Chairman and CEO",U.S.,"$2,944.92","$2,500.70",35%,"$16,167.65",18%
+413,55,Korea Aerospace Industries,"Ahn Hyun-ho, President and CEO",South Korea,"$1,566.65","$1,633.20",-1%,"$2,217.99",72%
+414,69,Viasat,"Richard Baldridge, President and CEO *",U.S.,"$1,027.72","$1,047.53",-6%,"$2,034.88",47%
+415,46,Amentum 10 11,"John Vollmer, CEO",U.S.,"$5,028.39","$2,663.03",85%,"$7,199.48",76%
+416,61,Bharat Electronics Limited,"M V Gowtama, Chairman and Managing Director",India,"$1,413.16","$1,438.23",4%,"$1,946.17",75%
+417,79,Embraer,"Francisco Gomes Neto, President and CEO",Brazil,$648.11,$828.79,-16%,"$3,959.06",17%
+418,27,Rolls-Royce,"Warren East, CEO",U.K.,"$5,019.10","$4,382.15",3%,"$15,120.52",32%
+419,59,Sierra Nevada Corporation,"Eren Ozmen, Chairwoman, President and Owner, and Fatih Ozmen, CEO and Owner",U.S.,"$2,085.56","$1,709.74",21%,"$2,428.29",80%
+420,NEW,Ukroboronprom,"Yuriy Husyev, Director General",Ukraine,$694.76,$806.05,-15%,"$1,269.54",47%
+421,47,Bechtel,"Brendan Bechtel, Chairman and CEO",U.S.,"$3,195.93","$2,100.78",35%,"$18,793.50",18%
+422,26,Booz Allen Hamilton,"Horacio D. Rozanski, President and CEO",U.S.,"$5,636.19","$4,804.96",6%,"$8,592.87",70%
+423,NEW,Lumen Technologies,"Jeff Storey, President and CEO",U.S.,$704.06,$657.32,12%,"$21,744.97",4%
+424,83,Indra,"Ignacio Mataix, CEO, and Cristina Ruiz, CEO *",Spain,$587.48,$589.07,-6%,"$3,300.02",17%
+425,71,Moog Inc.,"John R. Scannell, Chairman and CEO",U.S.,"$1,301.14","$1,008.18",15%,"$2,892.24",43%
+426,NEW,ManTech,"Kevin M. Phillips, Chairman of the Board, CEO and President",U.S.,"$2,080.40",$nan,,"$2,528.55",78%
+427,44,Rafael Advanced Defense Systems,"Yoav Har-Even, President and CEO",Israel,"$2,997.46","$2,755.51",1%,"$2,944.80",100%
+428,21,Mitsubishi Heavy Industries 13,"Seiji Izumisawa, President and CEO",Japan,"$4,078.68","$5,963.33",-42%,"$31,628.53",12%
+429,51,Aerojet Rocketdyne Holdings,"Eileen Drake, CEO and President",U.S.,"$1,604.78","$1,817.67",-26%,"$1,938.00",71%
+430,85,Mercury Systems,"Mark Aslett, President and CEO",U.S.,$852.28,$642.26,25%,$860.61,97%
+431,17,Almaz-Antey,"Yan Novikov, CEO",Russia,"$6,521.61","$8,397.73",-34%,"$7,097.52",92%
+432,61,Bharat Electronics Limited,"M V Gowtama, Chairman and Managing Director",India,"$1,404.94","$1,282.31",4%,"$2,089.21",75%
+433,29,General Electric 1,"H. Lawrence Culp, Chairman of the Board and CEO *",U.S.,"$4,422.36","$4,475.07",0%,"$81,847.83",6%
+434,78,Day & Zimmermann,"Hal Yoh, Chair and CEO",U.S.,$704.20,$859.86,-10%,"$2,275.00",31%
+435,NEW,Spirit AeroSystems,"Tom Gentile, President and CEO",U.S.,$640.15,$nan,,"$3,497.64",18%
+436,73,Meggitt,"Tony Wood, CEO",U.K.,$961.55,"$1,052.68",-6%,"$2,299.10",46%
+437,67,Hensoldt,"Thomas Mueller, CEO",Germany,"$1,261.51","$1,137.03",10%,"$1,271.65",100%
+438,40,Saab,"Micael Johansson, President and CEO",Sweden,"$3,093.99","$3,364.20",6%,"$3,984.03",88%
+439,42,KBR,"Stuart Bradie, President and CEO",U.S.,"$2,864.48","$3,030.39",-4%,"$6,103.06",48%
+440,67,Hensoldt,"Thomas Mueller, CEO",Germany,"$1,501.73","$1,209.86",10%,"$1,268.35",100%
+441,NEW,Navantia,"Ricardo Domínguez García-Baquero, Chairman",Spain,"$1,082.16",$986.42,-8%,"$1,192.55",80%
+442,NEW,Lumen Technologies,"Jeff Storey, President and CEO",U.S.,$724.51,$687.30,12%,"$19,863.41",4%
+443,50,Oshkosh Corporation,"John Pfeifer, President and CEO *",U.S.,"$2,105.96","$2,149.14",11%,"$7,011.30",33%
+444,22,Dassault,"Eric Trappier, Chairman and CEO",France,"$3,874.93","$5,863.24",-35%,"$5,867.37",59%
+445,36,SAIC,"Nazzic Keene, CEO",U.S.,"$2,965.17","$3,419.14",-1%,"$7,342.18",47%
+446,75,Ultra Electronics,"Simon Pryce, CEO",U.K.,$915.42,$925.88,-8%,"$1,024.71",75%
+447,8,China North Industries Group Corporation Limited,"Jiao Kaihe, Chairman, and Liu Dashan, President",China,"$15,791.07","$14,036.90",3%,"$64,455.43",22%
+448,84,Peraton 27,"Stu Shea, Chairman, President and CEO",U.S.,$622.84,$598.71,3%,"$1,072.38",63%
+449,68,LIG Nex1,"Kim Ji-Chan, President and CEO",South Korea,"$1,281.77","$1,240.89",9%,"$1,231.37",100%
+450,NEW,ManTech,"Kevin M. Phillips, Chairman of the Board, CEO and President",U.S.,"$2,065.13",$nan,,"$2,606.85",78%
+451,20,China Aerospace Science and Technology Corporation,"Wu Yansheng, Chairman of the Board, and Xu Qiang, President",China,"$8,740.86","$7,971.52",7%,"$41,230.30",21%
+452,33,Rheinmetall,"Armin Papperger, CEO",Germany,"$4,123.76","$3,910.13",8%,"$6,243.68",63%
+453,67,Hensoldt,"Thomas Mueller, CEO",Germany,"$1,257.74","$1,212.92",10%,"$1,507.09",100%
+454,13,Leonardo,"Alessandro Profumo, CEO",Italy,"$11,944.56","$11,137.17",1%,"$15,252.98",73%
+455,16,Thales,"Patrice Caine, Chairman and CEO",France,"$9,664.32","$8,728.65",0%,"$18,531.50",48%
+456,37,Perspecta,"Mac Curtis, President and CEO",U.S.,"$2,903.36","$3,449.86",-6%,"$4,771.60",69%
+457,NEW,Aerospace Corporation,"Steven J. Isakowitz, President and CEO",U.S.,"$1,038.52",$nan,,"$1,626.09",69%
+458,55,Korea Aerospace Industries,"Ahn Hyun-ho, President and CEO",South Korea,"$1,820.39","$1,851.08",-1%,"$2,326.63",72%
+459,NEW,BWX Technologies,"Rex D. Geveden, President and CEO",U.S.,"$1,505.89","$1,573.86",11%,"$2,186.84",77%
+460,25,Honeywell,"Darius Adamczyk, Chairman and CEO",U.S.,"$5,999.31","$5,171.45",9%,"$33,539.26",18%
+461,23,Leidos 9,"Roger Krone, Chairman and CEO",U.S.,"$7,782.97","$5,876.55",17%,"$11,757.57",60%
+462,58,Fincantieri,"Giuseppe Bono, CEO",Italy,"$2,163.22","$1,713.75",31%,"$6,554.68",33%
+463,35,Tactical Missiles Corporation,"Boris Obnosov, Director General",Russia,"$2,672.96","$3,274.27",-16%,"$2,921.43",98%
+464,21,Mitsubishi Heavy Industries 13,"Seiji Izumisawa, President and CEO",Japan,"$3,798.45","$7,116.46",-42%,"$33,762.95",12%
+465,53,Turkish Aerospace Industries,"Temel Kotil, President and CEO",Turkey,"$1,328.75","$1,934.05",-32%,"$1,594.39",84%
+466,7,BAE Systems 1,"Charles Woodburn, Group CEO",U.K.,"$25,729.29","$21,304.74",12%,"$26,527.05",95%
+467,12,Airbus 8,"Guillaume Faury, CEO",Netherlands/France,"$12,915.11","$12,378.23",7%,"$53,946.62",21%
+468,63,Vectrus,"Charles Prow, President and CEO",U.S.,"$1,421.45","$1,411.66",1%,"$1,517.17",99%
+469,78,Day & Zimmermann,"Hal Yoh, Chair and CEO",U.S.,$726.83,$882.29,-10%,"$2,203.16",31%
+470,62,Melrose Industries 18,"Simon Peckham, Chief Executive",U.K.,"$1,401.70","$1,279.12",3%,"$13,083.79",12%
+471,NEW,Lumen Technologies,"Jeff Storey, President and CEO",U.S.,$735.30,$680.13,12%,"$21,155.83",4%
+472,75,Ultra Electronics,"Simon Pryce, CEO",U.K.,$786.19,$957.74,-8%,$993.99,75%
+473,NEW,Alion Science and Technology 1,"Steve Schorer, Chairman and CEO",U.S.,"$1,102.62",$876.78,24%,"$1,066.02",95%
+474,NEW,Aerospace Corporation,"Steven J. Isakowitz, President and CEO",U.S.,"$1,038.14",$nan,,"$1,591.46",69%
+475,NEW,Lumen Technologies,"Jeff Storey, President and CEO",U.S.,$767.86,$601.99,12%,"$18,797.90",4%
+476,69,Viasat,"Richard Baldridge, President and CEO *",U.S.,"$1,067.55","$1,122.13",-6%,"$2,345.49",47%
+477,87,Battelle,"Lewis Von Thaer, President and CEO",U.S.,$692.39,$530.43,26%,"$9,966.83",8%
+478,NEW,Woodward Inc.,"Thomas A. Gendron, Chairman of the Board, CEO and President",U.S.,$806.18,$nan,,"$2,563.36",31%
+479,68,LIG Nex1,"Kim Ji-Chan, President and CEO",South Korea,"$1,400.24","$1,280.80",9%,"$1,227.49",100%
+480,42,KBR,"Stuart Bradie, President and CEO",U.S.,"$2,878.42","$2,811.20",-4%,"$6,104.57",48%
+481,31,Elbit Systems,"Bezhalel Machlis, President and CEO",Israel,"$4,630.65","$3,665.76",4%,"$4,845.19",91%
+482,23,Leidos 9,"Roger Krone, Chairman and CEO",U.S.,"$7,251.96","$6,710.66",17%,"$11,756.07",60%
+483,71,Moog Inc.,"John R. Scannell, Chairman and CEO",U.S.,"$1,313.78","$1,133.46",15%,"$3,157.80",43%
+484,71,Moog Inc.,"John R. Scannell, Chairman and CEO",U.S.,"$1,302.10",$980.99,15%,"$2,928.09",43%
+485,51,Aerojet Rocketdyne Holdings,"Eileen Drake, CEO and President",U.S.,"$1,361.38","$1,808.61",-26%,"$2,115.54",71%
+486,28,Safran,"Olivier Andries, CEO *",France,"$5,127.67","$4,492.52",7%,"$20,534.04",25%
+487,7,BAE Systems 1,"Charles Woodburn, Group CEO",U.K.,"$22,938.71","$19,835.07",12%,"$25,405.39",95%
+488,48,Aselsan 15,"Haluk Gorgun, Chairman, President and CEO",Turkey,"$2,123.82","$1,982.99",2%,"$2,162.15",96%
+489,NEW,Maxar Technologies 21,"Dan Jablonsky, CEO",U.S.,"$1,157.71",$910.07,13%,"$1,606.71",62%
+490,11,China Aerospace Science and Industry Corporation,"Yuan Jie, Chairman, and Liu ShiQuan, President",China,"$11,640.62","$12,237.11",0%,"$33,941.80",32%
+491,53,Turkish Aerospace Industries,"Temel Kotil, President and CEO",Turkey,"$1,318.26","$1,797.14",-32%,"$1,625.16",84%
+492,44,Rafael Advanced Defense Systems,"Yoav Har-Even, President and CEO",Israel,"$2,582.31","$2,797.14",1%,"$2,773.00",100%
+493,9,L3Harris Technologies 6,"Bill Brown, Chair and CEO",U.S.,"$16,290.25","$13,760.44",2%,"$19,573.93",82%
+494,69,Viasat,"Richard Baldridge, President and CEO *",U.S.,"$1,110.61","$1,198.43",-6%,"$2,330.34",47%
+495,NEW,BWX Technologies,"Rex D. Geveden, President and CEO",U.S.,"$1,683.87","$1,611.94",11%,"$1,940.33",77%
+496,12,Airbus 8,"Guillaume Faury, CEO",Netherlands/France,"$11,204.23","$11,017.91",7%,"$51,672.95",21%
+497,NEW,Fluor Corporation 25,"David Constable, CEO",U.S.,$913.85,$628.28,33%,"$16,610.89",6%
+498,NEW,Spirit AeroSystems,"Tom Gentile, President and CEO",U.S.,$588.20,$nan,,"$3,175.60",18%
+499,59,Sierra Nevada Corporation,"Eren Ozmen, Chairwoman, President and Owner, and Fatih Ozmen, CEO and Owner",U.S.,"$1,727.51","$1,554.63",21%,"$2,567.45",80%
+500,58,Fincantieri,"Giuseppe Bono, CEO",Italy,"$2,287.72","$1,735.70",31%,"$6,749.55",33%
+501,26,Booz Allen Hamilton,"Horacio D. Rozanski, President and CEO",U.S.,"$6,013.42","$5,413.34",6%,"$8,440.32",70%
+502,65,QinetiQ 1 19,"Steve Wadey, CEO",U.K.,"$1,212.64","$1,066.10",24%,"$1,815.49",76%
+503,65,QinetiQ 1 19,"Steve Wadey, CEO",U.K.,"$1,306.38","$1,119.15",24%,"$1,673.59",76%
+504,26,Booz Allen Hamilton,"Horacio D. Rozanski, President and CEO",U.S.,"$5,996.11","$5,443.69",6%,"$8,628.75",70%
+505,22,Dassault,"Eric Trappier, Chairman and CEO",France,"$4,053.41","$5,384.81",-35%,"$6,803.75",59%
+506,NEW,Kawasaki Heavy Industries 13,"Yasuhiko Hashimoto, Representative Director, President and CEO",Japan,"$2,165.58",$nan,,"$13,690.51",14%
+507,58,Fincantieri,"Giuseppe Bono, CEO",Italy,"$2,392.47","$1,526.95",31%,"$7,241.77",33%
+508,72,Curtiss-Wright Corporation 20,"Lynn M. Bamford, President and CEO *",U.S.,"$1,168.62","$1,163.65",17%,"$2,257.82",53%
+509,47,Bechtel,"Brendan Bechtel, Chairman and CEO",U.S.,"$3,402.32","$2,131.92",35%,"$18,913.57",18%
+510,44,Rafael Advanced Defense Systems,"Yoav Har-Even, President and CEO",Israel,"$2,946.46","$2,887.56",1%,"$2,552.85",100%
+511,57,ST Engineering,"Vincent Chong, Group President and CEO",Singapore,"$1,699.07","$1,671.70",12%,"$5,273.66",36%
+512,34,CACI International,"John Mengucci, President and CEO",U.S.,"$3,763.85","$3,465.31",15%,"$6,256.53",70%
+513,95,Hyundai Rotem Company,"Yong-Bae Lee, CEO",South Korea,$639.82,$425.65,55%,"$2,157.27",30%
+514,NEW,HEICO 26,"Laurans A. Mendelson, Chairman of the Board, CEO and Director",U.S.,$793.51,$778.72,9%,"$1,821.39",44%
+515,NEW,Howmet Aerospace 1 22,"John C. Plant, Executive Chairman and Co-CEO",U.S.,$941.73,$nan,,"$4,899.55",19%
+516,NEW,Mitre,"Jason Providakes, President and CEO",U.S.,"$1,016.24",$nan,,"$1,914.28",55%
+517,NEW,Spirit AeroSystems,"Tom Gentile, President and CEO",U.S.,$582.33,$nan,,"$3,733.35",18%
+518,61,Bharat Electronics Limited,"M V Gowtama, Chairman and Managing Director",India,"$1,299.69","$1,299.64",4%,"$1,731.90",75%
+519,42,KBR,"Stuart Bradie, President and CEO",U.S.,"$2,575.14","$2,622.77",-4%,"$6,246.85",48%
+520,64,Austal,"Paddy Gregg, CEO *",Australia,"$1,342.60","$1,184.45",-4%,"$1,384.64",89%
+521,37,Perspecta,"Mac Curtis, President and CEO",U.S.,"$3,230.47","$3,424.51",-6%,"$4,279.03",69%
+522,81,AAR Corporation,"John M. Holmes, President and CEO",U.S.,$738.07,$729.27,10%,"$2,261.55",38%
+523,67,Hensoldt,"Thomas Mueller, CEO",Germany,"$1,455.17","$1,282.43",10%,"$1,451.39",100%
+524,NEW,ManTech,"Kevin M. Phillips, Chairman of the Board, CEO and President",U.S.,"$2,111.34",$nan,,"$2,649.57",78%
+525,26,Booz Allen Hamilton,"Horacio D. Rozanski, President and CEO",U.S.,"$5,154.00","$4,670.89",6%,"$8,290.11",70%
+526,27,Rolls-Royce,"Warren East, CEO",U.K.,"$4,759.39","$4,684.92",3%,"$16,170.92",32%
+527,22,Dassault,"Eric Trappier, Chairman and CEO",France,"$3,455.45","$5,678.79",-35%,"$6,612.47",59%
+528,29,General Electric 1,"H. Lawrence Culp, Chairman of the Board and CEO *",U.S.,"$4,801.85","$4,679.21",0%,"$72,755.83",6%
+529,74,CAE 24,"Marc Parent, President and CEO",Canada,$896.67,"$1,034.41",-8%,"$2,162.18",41%
+530,NEW,Kawasaki Heavy Industries 13,"Yasuhiko Hashimoto, Representative Director, President and CEO",Japan,"$1,943.97",$nan,,"$14,099.30",14%
+531,NEW,Ukroboronprom,"Yuriy Husyev, Director General",Ukraine,$589.16,$751.58,-15%,"$1,429.76",47%
+532,25,Honeywell,"Darius Adamczyk, Chairman and CEO",U.S.,"$6,029.75","$5,526.10",9%,"$34,594.67",18%
+533,25,Honeywell,"Darius Adamczyk, Chairman and CEO",U.S.,"$6,328.22","$5,622.18",9%,"$31,323.33",18%
+534,65,QinetiQ 1 19,"Steve Wadey, CEO",U.K.,"$1,350.60",$925.17,24%,"$1,697.72",76%
+535,78,Day & Zimmermann,"Hal Yoh, Chair and CEO",U.S.,$681.78,$896.24,-10%,"$2,476.97",31%
+536,13,Leonardo,"Alessandro Profumo, CEO",Italy,"$11,448.20","$12,077.76",1%,"$16,175.89",73%
+537,17,Almaz-Antey,"Yan Novikov, CEO",Russia,"$6,261.44","$9,039.52",-34%,"$6,901.96",92%
+538,23,Leidos 9,"Roger Krone, Chairman and CEO",U.S.,"$8,064.40","$6,913.38",17%,"$12,018.08",60%
+539,13,Leonardo,"Alessandro Profumo, CEO",Italy,"$11,663.01","$10,566.67",1%,"$13,798.86",73%
+540,NEW,Ukroboronprom,"Yuriy Husyev, Director General",Ukraine,$710.99,$786.27,-15%,"$1,486.38",47%
+541,95,Hyundai Rotem Company,"Yong-Bae Lee, CEO",South Korea,$664.30,$449.64,55%,"$2,178.64",30%
+542,NEW,Aerospace Corporation,"Steven J. Isakowitz, President and CEO",U.S.,"$1,110.48",$nan,,"$1,407.67",69%
+543,23,Leidos 9,"Roger Krone, Chairman and CEO",U.S.,"$7,241.32","$6,542.30",17%,"$11,570.49",60%
+544,NEW,Raytheon Technologies 3,"Greg Hayes, CEO and Executive Chairman",U.S.,"$39,124.82",$nan,,"$66,968.95",65%
+545,25,Honeywell,"Darius Adamczyk, Chairman and CEO",U.S.,"$5,949.77","$4,996.31",9%,"$32,152.45",18%
+546,83,Indra,"Ignacio Mataix, CEO, and Cristina Ruiz, CEO *",Spain,$544.37,$688.20,-6%,"$3,314.74",17%
+547,9,L3Harris Technologies 6,"Bill Brown, Chair and CEO",U.S.,"$14,194.05","$13,767.05",2%,"$16,940.76",82%
+548,33,Rheinmetall,"Armin Papperger, CEO",Germany,"$4,226.96","$3,656.25",8%,"$6,484.21",63%
+549,17,Almaz-Antey,"Yan Novikov, CEO",Russia,"$5,565.34","$8,315.16",-34%,"$6,247.76",92%
+550,6,Aviation Industry Corporation of China,"Tan Ruisong, Chairman of the Board, and Luo Ronghuai, President",China,"$24,397.81","$24,138.46",2%,"$63,043.54",38%
+551,NEW,Woodward Inc.,"Thomas A. Gendron, Chairman of the Board, CEO and President",U.S.,$785.07,$nan,,"$2,535.73",31%
+552,NEW,BWX Technologies,"Rex D. Geveden, President and CEO",U.S.,"$1,738.06","$1,334.05",11%,"$2,006.78",77%
+553,63,Vectrus,"Charles Prow, President and CEO",U.S.,"$1,372.02","$1,421.24",1%,"$1,377.36",99%
+554,64,Austal,"Paddy Gregg, CEO *",Australia,"$1,136.92","$1,277.63",-4%,"$1,423.88",89%
+555,57,ST Engineering,"Vincent Chong, Group President and CEO",Singapore,"$1,821.01","$1,656.97",12%,"$5,200.18",36%
+556,3,General Dynamics 5,"Phebe Novakovic, Chairman and CEO",U.S.,"$29,550.72","$32,433.44",1%,"$36,476.08",79%
+557,NEW,Aerospace Corporation,"Steven J. Isakowitz, President and CEO",U.S.,"$1,097.27",$nan,,"$1,552.36",69%
+558,NEW,China State Shipbuilding Corporation Limited 7,"Lei Fanpei, Chairman, and Yang Jincheng, Director and General Manager",China,"$13,653.77","$9,616.46",28%,"$65,722.29",20%
+559,NEW,Ukroboronprom,"Yuriy Husyev, Director General",Ukraine,$701.71,$696.44,-15%,"$1,449.06",47%
+560,4,Northrop Grumman,"Kathy J. Warden, Chairman, CEO and President",U.S.,"$29,695.42","$28,103.34",10%,"$34,060.45",85%
+561,NEW,Parsons Corporation 16,"Carey Smith, CEO",U.S.,"$1,807.41","$1,984.73",1%,"$4,051.86",49%
+562,NEW,Ukroboronprom,"Yuriy Husyev, Director General",Ukraine,$642.59,$791.50,-15%,"$1,492.79",47%
+563,NEW,China State Shipbuilding Corporation Limited 7,"Lei Fanpei, Chairman, and Yang Jincheng, Director and General Manager",China,"$13,589.18","$9,545.26",28%,"$71,779.62",20%
+564,NEW,HEICO 26,"Laurans A. Mendelson, Chairman of the Board, CEO and Director",U.S.,$784.03,$691.07,9%,"$1,925.21",44%
+565,53,Turkish Aerospace Industries,"Temel Kotil, President and CEO",Turkey,"$1,334.75","$1,742.34",-32%,"$1,551.64",84%
+566,NEW,Navantia,"Ricardo Domínguez García-Baquero, Chairman",Spain,"$1,005.12","$1,035.47",-8%,"$1,230.19",80%
+567,NEW,Mitre,"Jason Providakes, President and CEO",U.S.,"$1,058.55",$nan,,"$1,772.54",55%
+568,34,CACI International,"John Mengucci, President and CEO",U.S.,"$3,721.73","$3,368.17",15%,"$5,860.97",70%
+569,18,China South Industries Group Corporation,"Xu Xianping, Chairman of the Group and Secretary of the Party Committee, and Gong Yangde, Group Company Director and General Manager",China,"$10,678.80","$8,524.96",21%,"$33,223.14",31%
+570,52,TransDigm,"Kevin Stein, President, CEO and Director",U.S.,"$2,073.48","$1,874.02",13%,"$4,875.48",43%
+571,44,Rafael Advanced Defense Systems,"Yoav Har-Even, President and CEO",Israel,"$2,962.42","$2,756.30",1%,"$2,980.92",100%
+572,4,Northrop Grumman,"Kathy J. Warden, Chairman, CEO and President",U.S.,"$29,057.54","$27,859.97",10%,"$40,017.11",85%
+573,67,Hensoldt,"Thomas Mueller, CEO",Germany,"$1,432.31","$1,346.44",10%,"$1,396.73",100%
+574,NEW,FLIR Systems,"James J. Cannon, President and CEO",U.S.,$709.44,$763.25,-3%,"$1,951.55",40%
+575,6,Aviation Industry Corporation of China,"Tan Ruisong, Chairman of the Board, and Luo Ronghuai, President",China,"$27,721.21","$25,077.91",2%,"$71,050.13",38%
+576,70,PAE 23,"Charles Peiffer, Interim President and CEO, Executive Vice President, and Chief Financial Officer",U.S.,$970.41,"$1,040.07",-14%,"$2,181.51",42%
+577,23,Leidos 9,"Roger Krone, Chairman and CEO",U.S.,"$7,095.43","$6,908.53",17%,"$12,104.37",60%
+578,82,Cubic Corporation,"Bradley H. Feldmann, Chairman, President and CEO",U.S.,$572.69,$624.72,-2%,"$1,535.66",43%
+579,12,Airbus 8,"Guillaume Faury, CEO",Netherlands/France,"$11,228.23","$10,330.68",7%,"$52,794.99",21%
+580,NEW,China State Shipbuilding Corporation Limited 7,"Lei Fanpei, Chairman, and Yang Jincheng, Director and General Manager",China,"$13,800.29","$9,668.02",28%,"$62,030.64",20%
+581,NEW,Lumen Technologies,"Jeff Storey, President and CEO",U.S.,$791.02,$711.78,12%,"$21,215.18",4%
+582,42,KBR,"Stuart Bradie, President and CEO",U.S.,"$2,661.51","$2,849.01",-4%,"$6,245.16",48%
+583,3,General Dynamics 5,"Phebe Novakovic, Chairman and CEO",U.S.,"$28,443.69","$31,514.80",1%,"$41,645.06",79%
+584,NEW,Mitre,"Jason Providakes, President and CEO",U.S.,"$1,073.96",$nan,,"$1,727.65",55%
+585,19,Huntington Ingalls Industries,"Mike Petters, President and CEO",U.S.,"$8,986.06","$7,618.73",7%,"$9,628.06",92%
+586,NEW,Woodward Inc.,"Thomas A. Gendron, Chairman of the Board, CEO and President",U.S.,$780.87,$nan,,"$2,711.10",31%
+587,15,China Electronics Technology Group,"Xiong Qunli, Chairman, and Wu Manqing, President *",China,"$10,961.66","$10,242.22",3%,"$34,999.51",31%
+588,46,Amentum 10 11,"John Vollmer, CEO",U.S.,"$5,446.28","$2,790.17",85%,"$6,983.98",76%
+589,75,Ultra Electronics,"Simon Pryce, CEO",U.K.,$830.31,$984.04,-8%,"$1,165.09",75%
+590,NEW,Kratos,"Eric DeMarco, President and CEO",U.S.,$643.71,$nan,,$677.03,92%
+591,8,China North Industries Group Corporation Limited,"Jiao Kaihe, Chairman, and Liu Dashan, President",China,"$15,383.20","$14,189.44",3%,"$72,432.78",22%
+592,72,Curtiss-Wright Corporation 20,"Lynn M. Bamford, President and CEO *",U.S.,"$1,353.84","$1,089.81",17%,"$2,598.03",53%
+593,1,Lockheed Martin 1 2,"James D. Taiclet, Chairman, President and CEO",U.S.,"$60,676.99","$58,078.62",11%,"$65,767.87",96%
+594,61,Bharat Electronics Limited,"M V Gowtama, Chairman and Managing Director",India,"$1,409.34","$1,281.91",4%,"$1,910.67",75%
+595,NEW,Edge Group 11,"Faisal Al Bannai, CEO and Managing Director",United Arab Emirates,"$5,436.57",$nan,,"$5,324.42",100%
+596,59,Sierra Nevada Corporation,"Eren Ozmen, Chairwoman, President and Owner, and Fatih Ozmen, CEO and Owner",U.S.,"$1,781.91","$1,519.84",21%,"$2,359.70",80%
+597,79,Embraer,"Francisco Gomes Neto, President and CEO",Brazil,$710.64,$767.43,-16%,"$3,501.53",17%
+598,60,Serco 17,"Rupert Soames, Group CEO",U.K.,"$1,797.74","$1,402.36",16%,"$5,346.36",35%
+599,NEW,Fluor Corporation 25,"David Constable, CEO",U.S.,$910.71,$671.24,33%,"$16,601.41",6%
+600,42,KBR,"Stuart Bradie, President and CEO",U.S.,"$3,011.65","$2,648.80",-4%,"$5,696.15",48%
